@@ -47,14 +47,22 @@ dynamic_adjustment:
       run_duration: 03_00:00:00
       output_interval: 10_00:00:00
       restart_interval: 03_00:00:00
-      dt: 00:07:30
-      btr_dt: 00:00:15
-      Rayleigh_damping_coeff: None
+      dt: 00:05:00
+      btr_dt: 00:00:12
+      Rayleigh_damping_coeff: 5.0e-6
+
+    damped_adjustment_7:
+      run_duration: 06_00:00:00
+      output_interval: 10_00:00:00
+      restart_interval: 06_00:00:00
+      dt: 00:05:00
+      btr_dt: 00:00:12
+      Rayleigh_damping_coeff: 5.0e-6
 
     simulation:
       run_duration: 24_00:00:00
       output_interval: 10_00:00:00
       restart_interval: 06_00:00:00
-      dt: 00:10:00
-      btr_dt: 00:00:24
+      dt: 00:09:00
+      btr_dt: 00:00:15
       Rayleigh_damping_coeff: None
