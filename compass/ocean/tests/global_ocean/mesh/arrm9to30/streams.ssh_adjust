@@ -1,5 +1,17 @@
 <streams>
 
+<immutable_stream name="mesh"
+        io_type="pnetcdf,cdf5"/>
+
+<immutable_stream name="input"
+        io_type="pnetcdf,cdf5"/>
+
+<stream name="forcing_data"
+        io_type="pnetcdf,cdf5"/>
+
+<stream name="mixedLayerDepthsOutput"
+        io_type="pnetcdf,cdf5"/>
+
 <stream name="output_ssh"
         io_type="pnetcdf,cdf5"/>
 

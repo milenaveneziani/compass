@@ -1,5 +1,8 @@
 <streams>
 
+<immutable_stream name="input_init"
+        io_type="pnetcdf,cdf5"/>
+
 <stream name="output_init"
         io_type="pnetcdf,cdf5"/>
 
@@ -7,6 +10,12 @@
         io_type="pnetcdf,cdf5"/>
 
 <stream name="shortwave_forcing_data_init"
+        io_type="pnetcdf,cdf5"/>
+
+<stream name="land_ice_mask_init"
+        io_type="pnetcdf,cdf5"/>
+
+<stream name="topography"
         io_type="pnetcdf,cdf5"/>
 
 </streams>
